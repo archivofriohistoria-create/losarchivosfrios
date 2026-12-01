@@ -13,6 +13,9 @@
   a { color:#e0675f; }
   .muted { color:#9a968c; font-size:.9rem; }
   img { width:96px; height:96px; border-radius:50%; }
+  .redes a { color:#ebe5d6; text-decoration:none; border:1px solid #444; padding:4px 10px; border-radius:4px; margin-right:4px; }
+  .redes a:first-child { border-color:#c3342b; }
+  code { background:#1d1f22; padding:1px 5px; border-radius:3px; }
 </style>
 </head>
 <body>
@@ -20,7 +23,16 @@
   <img src="perfil.png" alt="Logo de Los Archivos Fríos">
   <h1>LOS ARCHIVOS <span>FRÍOS</span></h1>
   <p>Historias reales que estuvieron a punto de cambiarlo todo. Canal de divulgación histórica en YouTube, TikTok, Facebook e Instagram.</p>
-  <p class="muted">Última actualización: 1 de diciembre de 2026 · <a href="#en">English below</a></p>
+  <p class="redes">
+    <a href="https://www.youtube.com/@losarchivosfrios">▶ YouTube</a> ·
+    <a href="https://www.instagram.com/losarchivosfrios/">Instagram</a> ·
+    <a href="https://www.facebook.com/profile.php?id=1479594041906491">Facebook</a> ·
+    <a href="https://www.tiktok.com/@losarchivosfrios">TikTok</a>
+  </p>
+  <p class="muted">Última actualización: 1 de diciembre de 2026 · <a href="#privacidad">Privacidad</a> · <a href="#terminos">Términos</a> · <a href="#en">English</a></p>
+
+  <h2 id="herramienta">Los Archivos Fríos Publicador</h2>
+  <p>Herramienta interna, sin acceso público, que sube los videos aprobados del canal a <strong>YouTube</strong> (YouTube API Services, YouTube Data API v3), Facebook, Instagram y TikTok. <em>This tool uses YouTube API Services.</em></p>
 
   <h2 id="privacidad">Política de privacidad</h2>
   <p>"Los Archivos Fríos Publicador" es una herramienta interna que usa únicamente el dueño del canal para subir sus propios videos a sus propias cuentas de YouTube, TikTok, Facebook e Instagram mediante las API oficiales de cada plataforma.</p>
@@ -29,7 +41,9 @@
     <li><strong>Para qué:</strong> exclusivamente para publicar videos, títulos y descripciones en las cuentas del propio canal, y consultar el estado de esas publicaciones.</li>
     <li><strong>Dónde se guardan:</strong> en la computadora del dueño del canal. No se envían a servidores de terceros, no se venden ni se comparten.</li>
     <li><strong>Datos de otras personas:</strong> la herramienta no recopila datos de espectadores ni de otros usuarios.</li>
-    <li><strong>Cómo revocar el acceso:</strong> desde la configuración de seguridad de cada plataforma (Google, TikTok, Meta) se puede quitar el permiso en cualquier momento; al hacerlo, los tokens guardados dejan de funcionar y se eliminan.</li>
+    <li><strong>Datos de YouTube (API Services):</strong> la herramienta pide solo los permisos <code>youtube.upload</code> (subir videos) y <code>youtube.readonly</code> (confirmar el canal propio). No lee comentarios, estadísticas ni datos de otros canales.</li>
+    <li><strong>Cómo revocar el acceso:</strong> en cualquier momento desde <a href="https://security.google.com/settings/security/permissions">la página de permisos de Google</a>, la configuración de apps de Meta o la de TikTok. Al revocarlo, los tokens guardados dejan de funcionar.</li>
+    <li><strong>Eliminación de datos:</strong> los tokens se borran de la computadora del dueño al revocar el acceso o a pedido por correo a la dirección de contacto, dentro de los 7 días. No se guarda ningún otro dato.</li>
   </ul>
   <p>El uso de los datos de YouTube cumple los <a href="https://www.youtube.com/t/terms">Términos de servicio de YouTube</a> y la <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
 
@@ -41,7 +55,7 @@
 
   <hr style="border-color:#333;margin-top:3em">
   <h2 id="en">Privacy Policy (English)</h2>
-  <p>"Los Archivos Fríos Publicador" is an internal tool used only by the channel owner to upload their own videos to their own YouTube, TikTok, Facebook and Instagram accounts through each platform's official API. It only uses the access tokens each platform issues to the account owner and the basic account information (ID and name) needed to publish. Data is used solely to publish videos, titles and descriptions to the channel's own accounts and to check their status. Tokens are stored on the owner's computer and are never sold, shared or sent to third parties. The tool does not collect data from viewers or other users. Access can be revoked at any time from each platform's security settings (Google, TikTok, Meta). YouTube data use complies with the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <p>"Los Archivos Fríos Publicador" is an internal tool used only by the channel owner to upload their own videos to their own YouTube, TikTok, Facebook and Instagram accounts through each platform's official API. It only uses the access tokens each platform issues to the account owner and the basic account information (ID and name) needed to publish. Data is used solely to publish videos, titles and descriptions to the channel's own accounts and to check their status. For YouTube API Services it requests only the <code>youtube.upload</code> and <code>youtube.readonly</code> scopes and reads no comments, analytics or data from other channels. Tokens are stored on the owner's computer and are never sold, shared or sent to third parties. The tool does not collect data from viewers or other users. Access can be revoked at any time at <a href="https://security.google.com/settings/security/permissions">Google security settings</a> (and in Meta's and TikTok's app settings); stored tokens are deleted on revocation or within 7 days of a request to the contact email. YouTube data use complies with the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
   <h2>Terms of Service (English)</h2>
   <p>The tool is for the channel owner's private use and is not offered to the public. Published content is original; AI-recreated images are labeled as such in each video. Use of each platform is governed by its own terms.</p>
   <p>Contact: <a href="mailto:archivofrio.historia@gmail.com">archivofrio.historia@gmail.com</a></p>
