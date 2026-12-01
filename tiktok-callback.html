@@ -24,7 +24,11 @@
 <script>
   const q = new URLSearchParams(location.search);
   const est = document.getElementById("estado"), cod = document.getElementById("codigo");
-  if (q.get("code")) {
+  if (q.get("code") && (q.get("state") || "").startsWith("local")) {
+    // login iniciado desde el panel local del dueño: devuelve el código al panel en su computadora
+    est.textContent = "Autorización recibida. Volviendo al panel de publicación…";
+    location.replace("http://127.0.0.1:8765/callback" + location.search);
+  } else if (q.get("code")) {
     est.textContent = "Autorización recibida. La herramienta del canal leerá este código automáticamente.";
     cod.textContent = q.get("code"); cod.hidden = false;
   } else if (q.get("error")) {
